@@ -4,6 +4,8 @@ services:
             context: .
             dockerfile: Dockerfile.pocketbase
         env_file: apps/api/.env
+        labels:
+            observability.service: noisehaus-pocketbase
         ports:
             - "3435:8090"
         volumes:
